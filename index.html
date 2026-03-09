@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panav Kalra</title>
+  <meta name="description" content="Panav Kalra — builder, engineer, founder. Building at the intersection of AI, robotics, and real-world systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="nav">
+    <a href="#" class="nav-logo">PK</a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="mailto:pkalra35@gatech.edu" class="nav-cta magnetic">Get in touch</a>
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-top-row">
+      <div class="hero-badge">Georgia Tech '28 &middot; EE</div>
+      <div class="hero-counter">
+        <span class="flip-counter" id="dayCounter"></span> days building
+      </div>
+    </div>
+    <h1 class="hero-title" id="heroName" aria-label="Panav Kalra"></h1>
+    <p class="hero-subtitle" data-reveal>
+      I build things that work in the real world — rescue drones, driver safety AI, satellite systems, and whatever's next.
+    </p>
+    <div class="hero-links">
+      <a href="https://linkedin.com/in/panav-kalra" target="_blank" rel="noopener" class="magnetic">LinkedIn</a>
+      <a href="mailto:pkalra35@gatech.edu" class="magnetic">Email</a>
+      <a href="https://metiri-ai.com" target="_blank" rel="noopener" class="magnetic">Metiri AI</a>
+      <a href="https://cal.com/panav-kalra-hlms6p" target="_blank" rel="noopener" class="magnetic hero-cta" id="heroCta">Schedule a Call <span class="cta-arrow">&rarr;</span></a>
+    </div>
+  </header>
+
+  <section class="bento-section" id="work">
+    <h2 class="section-label" data-animate>What I've Built</h2>
+    <div class="bento-grid">
+      <article class="bento-card bento-feature tilt-card" data-animate>
+        <div class="bento-card-summary" data-expand-toggle>
+          <div class="bento-card-top">
+            <h3>Metiri AI</h3>
+            <span class="bento-date">2025 — 2026</span>
+          </div>
+          <span class="bento-role">Co-Founder & Head of Product</span>
+          <span class="bento-loc">Singapore</span>
+          <svg class="expand-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="bento-card-expand">
+          <div class="bento-card-expand-inner">
+            <p class="bento-desc">AI that watches how you drive and tells you if you're safe. Used by Singapore's biggest driving school.</p>
+            <div class="bento-tags"><span>AI/ML</span><span>Edge Computing</span><span>Computer Vision</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="bento-card bento-feature tilt-card" data-animate>
+        <div class="bento-card-summary" data-expand-toggle>
+          <div class="bento-card-top">
+            <h3>LifeSparrow — SparAI</h3>
+            <span class="bento-date">2023 — 2025</span>
+          </div>
+          <span class="bento-role">Co-Founder & Head of Technology</span>
+          <span class="bento-loc">Hong Kong Science Park</span>
+          <svg class="expand-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="bento-card-expand">
+          <div class="bento-card-expand-inner">
+            <p class="bento-desc">Autonomous drones that help Hong Kong firefighters find missing people 75% faster. $200K+ in B2B contracts, team of 6.</p>
+            <div class="bento-tags"><span>Drones</span><span>Computer Vision</span><span>Edge AI</span></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="bento-stat glass-card tilt-card" data-animate>
+        <span class="bento-stat-number" data-count="1">0</span>
+        <span class="bento-stat-label">Patent Granted</span>
+      </div>
+
+      <div class="bento-stat glass-card tilt-card" data-animate>
+        <span class="bento-stat-number" data-count="200">0</span>
+        <span class="bento-stat-suffix">K+</span>
+        <span class="bento-stat-label">B2B Revenue ($)</span>
+      </div>
+
+      <div class="bento-stat glass-card tilt-card" data-animate>
+        <span class="bento-stat-number" data-count="75">0</span>
+        <span class="bento-stat-suffix">%</span>
+        <span class="bento-stat-label">Search Time Cut</span>
+      </div>
+
+      <div class="bento-stat glass-card tilt-card" data-animate>
+        <span class="bento-stat-number" data-count="10500">0</span>
+        <span class="bento-stat-suffix">kg</span>
+        <span class="bento-stat-label">Ocean Waste Removed</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-exp" id="experience">
+    <h2 class="section-label" data-animate>Experience</h2>
+    <div class="exp-timeline">
+      <div class="exp-item tilt-card" data-animate data-exp="0">
+        <div class="exp-dot"></div>
+        <div class="exp-item-content">
+          <div class="exp-item-header">
+            <div>
+              <h3>UC Berkeley</h3>
+              <span class="exp-item-role">Bediako Lab &middot; Instrumentation & Automation Intern</span>
+            </div>
+            <span class="exp-item-date">Jun 2024 — Dec 2025</span>
+          </div>
+          <div class="exp-item-details" id="expDetails0"></div>
+        </div>
+      </div>
+
+      <div class="exp-item tilt-card" data-animate data-exp="1">
+        <div class="exp-dot"></div>
+        <div class="exp-item-content">
+          <div class="exp-item-header">
+            <div>
+              <h3>HK PolyU</h3>
+              <span class="exp-item-role">Intelligent Positioning Lab &middot; Electrical Engineering Intern</span>
+            </div>
+            <span class="exp-item-date">Jun 2023 — Jan 2025</span>
+          </div>
+          <div class="exp-item-details" id="expDetails1"></div>
+        </div>
+      </div>
+
+      <div class="exp-item tilt-card" data-animate data-exp="2">
+        <div class="exp-dot"></div>
+        <div class="exp-item-content">
+          <div class="exp-item-header">
+            <div>
+              <h3>HK PolyU</h3>
+              <span class="exp-item-role">Aeronautical Engineering &middot; Satellite Signal Processing Intern</span>
+            </div>
+            <span class="exp-item-date">Jun 2023 — Oct 2024</span>
+          </div>
+          <div class="exp-item-details" id="expDetails2"></div>
+        </div>
+      </div>
+
+      <div class="exp-item tilt-card" data-animate data-exp="3">
+        <div class="exp-dot"></div>
+        <div class="exp-item-content">
+          <div class="exp-item-header">
+            <div>
+              <h3>Clearbot</h3>
+              <span class="exp-item-role">Hong Kong &middot; Engineering Intern</span>
+            </div>
+            <span class="exp-item-date">Jun — Aug 2022</span>
+          </div>
+          <div class="exp-item-details" id="expDetails3"></div>
+        </div>
+      </div>
+
+      <div class="exp-item tilt-card" data-animate data-exp="4">
+        <div class="exp-dot"></div>
+        <div class="exp-item-content">
+          <div class="exp-item-header">
+            <div>
+              <h3>Hanson Robotics</h3>
+              <span class="exp-item-role">Hong Kong &middot; Robotics Intern</span>
+            </div>
+            <span class="exp-item-date">Nov 2021 — Jan 2022</span>
+          </div>
+          <div class="exp-item-details" id="expDetails4"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-terminal" id="skills">
+    <h2 class="section-label" data-animate>Technical</h2>
+    <div class="skills-terminal tilt-card" data-animate id="terminal">
+      <div class="terminal-bar">
+        <div class="terminal-dots"><span></span><span></span><span></span></div>
+        <span class="terminal-title">~/panav</span>
+      </div>
+      <div class="terminal-body" id="terminalBody" tabindex="0">
+        <div class="terminal-history" id="terminalHistory"></div>
+        <div class="terminal-input-line">
+          <span class="terminal-prompt">$</span>
+          <span class="terminal-input" id="terminalInput"></span>
+          <span class="terminal-cursor">|</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <span class="footer-name">Panav Kalra</span>
+        <span class="footer-loc">Atlanta, GA</span>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:pkalra35@gatech.edu" class="magnetic">pkalra35@gatech.edu</a>
+        <a href="https://linkedin.com/in/panav-kalra" target="_blank" rel="noopener" class="magnetic">LinkedIn</a>
+        <a href="https://metiri-ai.com" target="_blank" rel="noopener" class="magnetic">Metiri AI</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
